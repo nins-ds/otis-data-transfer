@@ -1,0 +1,22 @@
+[https://otisdatafactory-data-fetcher-dot-otis-data-factory.uc.r.appspot.com]
+
+gce to Otis data fetcher endpoints:
+
+one time run
+/gce-otis/fetch-data/cisco-eox-errors
+/gce-otis/fetch-data/cisco-eox-migration-details
+/gce-otis/fetch-data/cisco-eox-records
+/gce-otis/fetch-data/juniper-eox-product
+/gce-otis/fetch-data/juniper-eox-product-stage
+/gce-otis/fetch-data/juniper-eox-software
+/gce-otis/fetch-data/juniper-eox-software-stage
+
+
+scheduled run
+/gce-otis/seven-days/cisco-eox-errors
+/gce-otis/seven-days/cisco-eox-migration-details
+/gce-otis/seven-days/cisco-eox-records
+/gce-otis/seven-days/juniper-eox-product
+/gce-otis/seven-days/juniper-eox-product-stage
+/gce-otis/seven-days/juniper-eox-software-stage
+/gce-otis/seven-days/juniper-eox-software

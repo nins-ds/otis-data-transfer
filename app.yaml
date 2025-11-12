@@ -1,0 +1,16 @@
+service: otisdatafactory-data-fetcher
+runtime: java17
+env: standard
+instance_class: B4
+handlers:
+  - url: .*
+    script: auto
+manual_scaling:
+  instances: 1
+service_account: otis-data-factory@appspot.gserviceaccount.com
+
+beta_settings:
+  cloud_sql_instances: gcedev:us-central1:global-correlation-engine-8
+
+env_variables:
+  JAVA_TOOL_OPTIONS: "-Xmx1024m -Xms256m"
